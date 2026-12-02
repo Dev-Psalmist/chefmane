@@ -25,8 +25,6 @@ npm run preview
 - Vite
 - Neon PostgreSQL for reservations
 
-## Configuration
-
 Set `DATABASE_URL` in the deployment environment and create the reservations table using `db/schema.sql`.
 
 Restaurant contact details, opening hours and menu information are maintained in `src/data/site.js` and `src/data/menu.js`.
